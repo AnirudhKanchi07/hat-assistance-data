@@ -11,4 +11,7 @@ Behavior logs from 47 participants who each played up to 6 scenarios with a team
 Code is under MIT (`LICENSE`). Everything in `data/` is under CC BY 4.0 (`LICENSE-DATA`).
 
 ## Citation
-TODO: add after review.
+A. Kanchi, H. Wu and B. I. Epureanu, "Not All Assistance Is Equal: Evaluating Active and Passive Support for Task Allocation in Human-Autonomy Teams," in IEEE Systems, Man, and Cybernetics Letters, doi: 10.1109/LSMC.2026.3756325.
+keywords: {Decision making;Complexity theory;Timing;Autonomous agents;Loading;Modeling;Disasters;Resource management;Training;Tools},
+
+
